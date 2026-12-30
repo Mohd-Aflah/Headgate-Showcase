@@ -98,6 +98,8 @@ Twelve tasks of a kind are few. A difference of one or two tasks says nothing.
 
 ## Documentation
 
+Read the [research paper](https://headgate.aflah.xyz/docs/paper): question, method, data, results, failures and references.
+
 The full documentation is on the website: [overview](https://headgate.aflah.xyz/docs/overview), [how to use it](https://headgate.aflah.xyz/docs/using), [architecture](https://headgate.aflah.xyz/docs/architecture), [the checks](https://headgate.aflah.xyz/docs/checks), [the attack detector](https://headgate.aflah.xyz/docs/detector), [model evaluation](https://headgate.aflah.xyz/docs/evaluation), [policies](https://headgate.aflah.xyz/docs/policies), [governance](https://headgate.aflah.xyz/docs/governance), [API](https://headgate.aflah.xyz/docs/api), [operations](https://headgate.aflah.xyz/docs/operations) and [limits](https://headgate.aflah.xyz/docs/limits).
 
 <div align="center">
